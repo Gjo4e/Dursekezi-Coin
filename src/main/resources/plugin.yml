@@ -1,0 +1,26 @@
+name: DursekeziCoin
+main: com.example.dursekezicoin.DursekeziCoin
+version: 1.0.0
+api-version: 1.16
+author: You
+commands:
+  bal:
+    description: Show your Dursekezi Coin balance
+    usage: /bal
+    aliases: [balance]
+  baltop:
+    description: Show the top 10 balances
+    usage: /baltop
+  exchange:
+    description: Exchange 64 diamonds for 1 Dursekezi Coin item
+    usage: /exchange
+permissions:
+  dursekezicoin.bal:
+    description: Use /bal
+    default: true
+  dursekezicoin.baltop:
+    description: Use /baltop
+    default: true
+  dursekezicoin.exchange:
+    description: Use /exchange
+    default: true
